@@ -264,7 +264,7 @@ kubectl set env deployment/traffic-worker \
 
 A one-second pacing interval was introduced to reduce the frequency of successive requests from each worker thread.
 
-![Fix](evidence/fix.png)
+![Fix1](evidence/fix.png)
 
 ### Fix 4 — Reduce concurrency
 
